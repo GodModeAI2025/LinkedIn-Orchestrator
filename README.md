@@ -227,4 +227,4 @@ geändert hat, steht in [CHANGELOG.md](CHANGELOG.md).
 
 ## Lizenz
 
-MIT, siehe [LICENSE](LICENSE).
+Privates Forschungs- und Schulungsprojekt. Der Skill steht unter der [MIT-Lizenz](LICENSE).
